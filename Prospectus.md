@@ -1,10 +1,17 @@
 Luke Bonner
+
 Chiamaka Ezuruonye
+
 Hayden Garrett
+
 CIS-467-Winter 2022
+
 Professor Engelsma
+
 January 18th, 2022
+
 Team Civil: Prospectus 
+
 
 **Introduction**
 	Our team for this capstone project consists of Luke Bonner, Amaka Ezuruonye, and Hayden Garret. Each of us has some experience in web development and will work together this semester to better hone our skills and contribute to the success of this project. Our goal is to expound upon a previously started website to help improve the site both contextually and visually by adding data/information and updating the framework. 
