@@ -33,6 +33,7 @@ NodeJS: An open-source, cross-platform, back-end JavaScript runtime environment 
 **Visual Studio Code:** A source-code editor made by Microsoft for Windows, Linux and macOS. Features include support for debugging, syntax highlighting, intelligent code completion, snippets, code refactoring, and embedded Git.
 
 **8 ACM Ethical Principles:**
+
 **1.2:** Avoid Harm
 
 **1.4:** Be fair and take action not to discriminate
