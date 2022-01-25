@@ -34,10 +34,17 @@ NodeJS: An open-source, cross-platform, back-end JavaScript runtime environment 
 
 **8 ACM Ethical Principles:**
 **1.2:** Avoid Harm
+
 **1.4:** Be fair and take action not to discriminate
+
 * 1.3: Honest and Trustworthy - Communicate by being open and honest with each other and our sponsor with any questions, concerns or problems that may arise. 
+
 **1.6:** Respect Privacy 
+
 **1.7:** Honor Confidentiality
+
 **2.2:** Maintain high standards of professional competence, conduct and ethical practice - Credit any references to data or code used within our project. 
+
 **2.6:** Perform work only in areas of competence - Work as a team and help each other when needed/requested.
+
 **3.5:** Create Opportunities for members of the team to grow as professionals - Take responsibility for work both individually and as a team.
