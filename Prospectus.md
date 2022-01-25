@@ -11,7 +11,7 @@ Team Civil: Prospectus
 
 **Team Member Technical Backgrounds and Expected Growth**
 
-	Luke is a senior of Computer Science, with a background in web app development both from his study at GVSU and from employment outside of his studies.  While he has found enjoyment in web development, he does not know if that is ultimately what he will choose to pursue as a career as cybersecurity and cyber forensics appeal to him.  With his experience in web development, he intends to make his work with Team Civil go smoothly and to attempt to propose solutions when troubleshooting hits a wall. 
+Luke is a senior of Computer Science, with a background in web app development both from his study at GVSU and from employment outside of his studies.  While he has found enjoyment in web development, he does not know if that is ultimately what he will choose to pursue as a career as cybersecurity and cyber forensics appeal to him.  With his experience in web development, he intends to make his work with Team Civil go smoothly and to attempt to propose solutions when troubleshooting hits a wall. 
 
 Amaka is a senior Computer Science major who has worked with some HTML, CSS and minor Javascript in prior classes and hopes to work in Software, Web or Game Development upon graduating. She also has experience with coding in Java, C, Assembly, C#, and Python and is currently taking CIS 343: Structures of Programming Languages which she hopes will help her improve her programing and logic skills. Though she is far from an expert in web development she hopes to improve her personal and professional skills and expand her knowledge over the course of the semester in order to help her teammates deliver a successful project.  
 
