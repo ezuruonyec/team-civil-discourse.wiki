@@ -1,1 +1,1 @@
-[final report PDF](https://github.com/ezuruonyec/team-civil-discourse/blob/master/wiki-assets/Sprint%20%235%20Report.pdf)
+[Final report PDF](https://github.com/ezuruonyec/team-civil-discourse/blob/master/wiki-assets/Final%20Report.pdf)
